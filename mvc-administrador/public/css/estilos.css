@@ -1,0 +1,104 @@
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #e2df9a 0%, #f0efc2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.login-container {
+    background: #fff;
+    width: 100%;
+    max-width: 370px;
+    padding: 36px 32px 28px 32px;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(44,62,80,0.13);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.login-container h2 {
+    text-align: center;
+    margin-bottom: 24px;
+    color: #2C3E50;
+    font-size: 2rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.form-control {
+    width: 100%;
+    padding: 10px 12px;
+    margin: 8px 0 18px 0;
+    border-radius: 8px;
+    border: 1px solid #cfcba3;
+    font-size: 16px;
+    background: #f7f8fa;
+    transition: border-color 0.3s;
+    box-sizing: border-box;
+}
+.form-control:focus {
+    border-color: #cfcba3;
+    outline: none;
+}
+.btn-enviar {
+    width: 100%;
+    padding: 11px;
+    background: linear-gradient(90deg, #e2df9a 0%, #cfcba3 100%);
+    color: #2C3E50;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+    margin-top: 5px;
+    margin-bottom: 8px;
+}
+.btn-enviar:hover {
+    background: linear-gradient(90deg, #cfcba3 0%, #e2df9a 100%);
+}
+.error-message {
+    color: #e74c3c;
+    background: #fbeee6;
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 18px;
+    text-align: center;
+    font-size: 15px;
+    width: 100%;
+}
+.register-link {
+    display: block;
+    text-align: center;
+    margin-top: 12px;
+    color: #8a7f4f;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.3s;
+    font-weight: 500;
+}
+.register-link:hover {
+    color: #6e663f;
+    text-decoration: underline;
+}
+@media (max-width: 500px) {
+    .login-container { max-width: 98vw; padding: 20px 7vw; }
+    .login-container h2 { font-size: 1.3rem; }
+}
+.campo-contrasena {
+    position: relative;
+}
+.campo-contrasena input {
+    padding-right: 40px;
+}
+.campo-contrasena span {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 18px;
+    color: #2C3E50;
+}

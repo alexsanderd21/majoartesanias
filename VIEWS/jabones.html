@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="../PUBLIC/img/logo.jpeg" type="image/x-icon" />
+    <title>MAJO ARTESANIAS</title>
+    <link rel="stylesheet" href="../PUBLIC/css/stylenav.css" />
+    <link rel="stylesheet" href="../PUBLIC/css/index.css" />
+    <link rel="stylesheet" href="../PUBLIC/css/footer.css" />
+  </head>
+
+  <body>
+    <!-- Encabezado principal -->
+    <header class="header">
+      <div id="company-info">
+        <figure id="block-logo">
+          <img src="../PUBLIC/img/logo majo sin fondo.png" alt="" />
+        </figure>
+        <h1>Majo Artesanias</h1>
+      </div>
+      <nav class="nav">
+        <!-- Menú de navegación -->
+        <ul class="nav-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li class="dropdown">
+            <a href="#">Categoria</a>
+            <!-- Submenú desplegable -->
+            <ul class="submenu">
+              <li><a href="jabones.html">Jabones artesanales</a></li>
+              <li><a href="bolsos.html">Bolsos</a></li>
+              <li><a href="peluches.html">Peluches tejidos</a></li>
+              <li><a href="bancos.html">Bancos</a></li>
+              <li><a href="bandejas.html">Bandejas wayú</a></li>
+              <li><a href="canastos.html">Canastos</a></li>
+              <li><a href="contenedores.html">Contenedores</a></li>
+              <li><a href="aretes.html">Aretes</a></li>
+            </ul>
+          </li>
+          <li><a href="#">Contacto</a></li>
+        </ul>
+
+        <!-- Barra de búsqueda -->
+        <div class="search-bar">
+          <input type="text" id="search-input" placeholder="Buscar productos..." />
+          <button id="search-button">🔍</button>
+        </div>
+
+        <!-- Opciones de registro y acceso -->
+        <div class="auth-links">
+          <a href="#" class="register">Registrarme</a>
+          <a href="#" class="login">Acceder</a>
+        </div>
+      </nav>
+    </header>
+
+    <h3 id="titulo-mas-vendidos">JABONES ARTESANALES</h3>
+
+    <main>
+      <article class="producto-main">
+        <a href="#modal-jabon-shampoo">
+          <img src="../PUBLIC/img/shampoo.png" alt="Producto" />
+        </a>
+
+        <div class="texto-producto-main">
+            <p class="tittle-product-main">Código 9</p>
+          <p class="tittle-product-main">Dúo de shampoo artesanal</p>
+          <p>$95.000</p>
+        </div>
+      </article>
+
+      <article class="producto-main">
+        <a href="#modal-jabón-fresía"></a>
+        <img src="../PUBLIC/img/jabon6.jpeg" alt="Producto" />
+        </a>
+
+        <div class="texto-producto-main">
+          <p class="tittle-product-main">Código 10</p>
+          <p class="tittle-product-main">Jabón fresía</p>
+          <p>$25.000</p>
+        </div>
+      </article>
+
+      <article class="producto-main">
+        <a href="#modal-jabón-de-avena"></a>
+        <img src="../PUBLIC/img/jabon3.jpg" alt="Producto" />
+        </a>
+
+        <div class="texto-producto-main">
+          <p class="tittle-product-main">Código0 11</p>
+          <p class="tittle-product-main">Jabón de avena</p>
+          <p>$20.000</p>
+        </div>
+      </article>
+
+      <article class="producto-main">
+        <img src="../PUBLIC/img/jabon1.jpg" alt="Producto" />
+        <div class="texto-producto-main">
+          <p class="tittle-product-main">Códigob 12</p>
+          <p class="tittle-product-main">Jabón de manzanilla</p>
+          <p>$16.000</p>
+        </div>
+      </article>
+    </main>
+
+    <!--El siguiente es el bloque del footer-->
+
+    <footer>
+      <figure>
+        <img class="iconoEmpresaFooter" src="../PUBLIC/img/logo.jpeg" alt="logo" />
+      </figure>
+
+      <div class="bloquesFooter">
+        <p>Majo Artesanias</p>
+        <p>Majo_artesania@gmail.com</p>
+        <p>3234818135</p>
+      </div>
+
+      <div class="bloquesFooter">
+        <p>Sede La Tebaida,Quíndio</p>
+      </div>
+
+      <div class="bloquesRedes">
+        <figure class="redes">
+          <a href="https://www.whatsapp.com/3103597742"
+            ><img src="../PUBLIC/img/bxl-whatsapp.svg" alt="logos redes"
+          /></a>
+        </figure>
+        <figure class="redes">
+          <a href="https://www.instagram.com/majo_.artesanias?igsh=MXB5bGV3dG5mZjVsYQ=="
+            ><img src="../PUBLIC/img/bxl-instagram.svg" alt="logos redes"
+          /></a>
+        </figure>
+        <figure class="redes">
+          <a href="https://www.facebook.com/share/16fLKKuQva/"
+            ><img src="../PUBLIC/img/bxl-facebook.svg" alt="logos redes"
+          /></a>
+        </figure>
+      </div>
+    </footer>
+
+    <!-- Antes: <a href="#" id="modal-jabon-shampoo" class="modal"> -->
+    <div
+      id="modal-jabon-shampoo"
+      class="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="title-jabon-shampoo"
+    >
+      <!-- Overlay que cierra al hacer clic fuera -->
+      <a href="#" class="modal-overlay" aria-label="Cerrar"></a>
+
+      <!-- Contenido del modal -->
+      <div class="modal-content">
+        <a href="#" class="modal-close" aria-label="Cerrar">&times;</a>
+        <img src="../PUBLIC/img/shampoo.png" alt="Producto" />
+        <h2 id="title-jabon-shampoo">Dúo de shampoo artesanal</h2>
+        <p>Shampoo natural elaborado con ingredientes orgánicos a base de romnero y carotenos.</p>
+        <p><strong>$95.000</strong></p>
+      </div>
+    </div>
+
+    <!--SE COPIA DESDE AQUI-->
+
+<div
+      id="modal-jabón-fresía"
+      class="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="title-jabón-fresía"
+    >
+      <!-- Overlay que cierra al hacer clic fuera -->
+      <a href="#" class="modal-overlay" aria-label="Cerrar"></a>
+
+      <!-- Contenido del modal -->
+      <div class="modal-content">
+        <a href="#" class="modal-close" aria-label="Cerrar">&times;</a>
+        <img src="../PUBLIC/img/jabon6.jpeg" alt="Producto" />
+        <h2 id="title-jabon-fresia">Dúo de Jabón Fresia</h2>
+        <p>Duo de jabones elaborados a base de Fresia y esencias florales con beneficios para la piel.</p>
+        <p><strong>$25.000</strong></p>
+      </div>
+    </div>
+
+    <!--HASTA AQUI-->
+
+<div
+      id="modal-jabón-de-avena"
+      class="modal"
+      role="dialog"
+      aria-modal="true" 
+      aria-labelledby="title-jabón-de-avena"
+    >
+      <!-- Overlay que cierra al hacer clic fuera -->
+      <a href="#" class="modal-overlay" aria-label="Cerrar"></a>
+
+      <!-- Contenido del modal -->
+      <div class="modal-content">
+        <a href="#" class="modal-close" aria-label="Cerrar">&times;</a>
+        <img src="../PUBLIC/img/jabon3.jpg" alt="Producto" />
+        <h2 id="title-jabon-de-avena">jabon de avena</h2>
+        <p>cuida tu piel sensible con nuestro jabon artesanal de avena formulado con avena coloidal,calma la irritación, alivia la picazón y proporciona una hidratacion suave</p>
+        <p><strong>$20.000</strong></p>
+      </div>
+    </div>
+
+
+    <div
+      id="modal-jabón-de-manzanilla"
+      class="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="title-jabón-de-manzanilla"
+    >
+      <!-- Overlay que cierra al hacer clic fuera -->
+      <a href="#" class="modal-overlay" aria-label="Cerrar"></a>
+
+      <!-- Contenido del modal -->
+      <div class="modal-content">
+        <a href="#" class="modal-close" aria-label="Cerrar">&times;</a>
+        <img src="../PUBLIC/img/jabon6.jpeg" alt="Producto" />
+        <h2 id="title-jabon-fresia">Dúo de Jabón Fresia</h2>
+        <p>Duo de jabones elaborados a base de Fresia y esencias florales con beneficios para la piel.</p>
+        <p><strong>$25.000</strong></p>
+      </div>
+    </div>
+
+  </body>
+</html>

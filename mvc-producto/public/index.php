@@ -1,0 +1,1 @@
+<?php header('Location: ../vista/productoVista.php'); ?>

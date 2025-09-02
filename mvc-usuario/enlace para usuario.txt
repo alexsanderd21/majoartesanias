@@ -1,0 +1,1 @@
+http://localhost/majoartesanias/mvc-usuario/vista/inicioVista.php

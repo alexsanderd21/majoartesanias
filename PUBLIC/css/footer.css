@@ -1,0 +1,48 @@
+/* footer */
+
+footer {
+    display: grid;
+    grid-template-columns: 20% 30% 30% 20%;
+    grid-template-rows: 100px;
+    height: 100px;
+    background-color: #f0f0f0;
+    place-items: center;
+}
+
+footer figure {
+    width: 100%;
+    height: 100%;
+}
+
+.iconoEmpresaFooter {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.bloquesFooter {
+    height: 100%;
+    text-align: center;
+}
+
+.bloquesRedes {
+    display: grid;
+    grid-template-columns: repeat(3,20%);
+    grid-template-rows: 60px;
+    text-align: center;
+}
+
+.redes {
+    width: 100%;
+    height: 100%;
+}
+
+.redes a {
+    width: 100%;
+    height: 100%;
+}
+
+.redes img {
+    width: 100%;
+    height: 100%;
+}
